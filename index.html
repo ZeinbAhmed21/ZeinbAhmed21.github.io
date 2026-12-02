@@ -12,8 +12,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>document.documentElement.className="js";</script>
-<link rel="stylesheet" href="styles.css?v=3">
+<script>
+/* Reveal animation is progressive enhancement: if script.js never reports in, unhide everything. */
+document.documentElement.className = "js";
+window.setTimeout(function () {
+  if (!window.__revealReady) { document.documentElement.className = ""; }
+}, 2500);
+</script>
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -362,6 +368,6 @@
   <span>Egypt · <span id="year">2026</span></span>
 </footer>
 
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>
