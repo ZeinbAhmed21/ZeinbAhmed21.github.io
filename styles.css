@@ -699,10 +699,14 @@ footer{
 
 /* ---------- reveal ---------- */
 
+/* Reveal is neutralised: content is always visible. The .reveal class stays in the
+   markup and the observer still adds .is-in, but nothing is ever hidden, so a slow
+   script, a failed observer or an odd device can never leave the page blank. */
+.reveal,
 .js .reveal{
-  opacity:0;
-  transform:translateY(20px);
-  transition:opacity .9s var(--ease), transform .9s var(--ease);
+  opacity:1;
+  transform:none;
+  transition:none;
 }
 .js .reveal.is-in{ opacity:1; transform:none; }
 .still .reveal, .still .reveal.is-in{ opacity:1 !important; transform:none !important; }
